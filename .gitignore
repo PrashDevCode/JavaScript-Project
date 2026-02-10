@@ -1,0 +1,8 @@
+# Excel temp files
+~$*.xlsx
+
+# Node modules
+node_modules/
+
+# Environment files
+.env
